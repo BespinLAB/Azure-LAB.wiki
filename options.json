@@ -8,10 +8,10 @@
     "order": [
       "Home.md",
       "Cloud-Administration.md",
-      "Azure-VM.md"
+      "Cloud-Administration--Azure-VM.md"
     ]
   },
-  "separator": ":-",
+  "separator": "--",
   "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
