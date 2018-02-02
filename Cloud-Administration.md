@@ -3,7 +3,7 @@
 ## Contents
 
 - Cloud Orientation
-- [Azure Virtual Machines](https://github.com/BespinLAB/Azure-LAB/wiki/Azure-VM)
+- [Azure Virtual Machines](https://github.com/BespinLAB/Azure-LAB/wiki/Cloud-Administration--Azure-VM)
 - Azure Virtual Networks
 - Azure Identity
 - Azure Storage
