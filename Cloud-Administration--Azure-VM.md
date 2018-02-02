@@ -10,11 +10,11 @@
 
 #### 비디오: 가상머신 소개
 
-[![가상머신 소개](http://img.youtube.com/vi/KSVr31kBZxs/0.jpg)](https://youtu.be/KSVr31kBZxs?t=0s)
+[![가상머신 소개](http://img.youtube.com/vi/KSVr31kBZxs/0.jpg){: target="_blank" }](https://youtu.be/KSVr31kBZxs?t=0s)
 
 #### 데모: 가상머신 만들기
 
-[![가상머신 소개](http://img.youtube.com/vi/r-F-lAcioiI/0.jpg)](https://youtu.be/r-F-lAcioiI?t=0s)
+[![가상머신 소개](http://img.youtube.com/vi/r-F-lAcioiI/0.jpg){: target="_blank" }](https://youtu.be/r-F-lAcioiI?t=0s)
 
 #### IaaS 클라우드 서비스란?
 
@@ -58,11 +58,11 @@ Azure 가상머신으로 클라우드 상에서 가상머신을 만들고 사용
 
 Azure 가상머신 구동에 대한 더 다양한 시나리오를 확인하려면, Azure 문서에 있는 [이 항목](https://docs.microsoft.com/ko-kr/azure/virtual-machines/windows/overview?toc=/azure/virtual-machines/windows/toc.json)을 확인하세요.
 
-추가적인 내용은 다음을 확인하세요.
-Azure 가상머신 https://aka.ms/edx-azure202x-az01
-앱 서비스 https://aka.ms/edx-azure202x-az03
-클라우드 서비스 가격 https://aka.ms/edx-azure202x-az04 
-가상네트워크 https://aka.ms/edx-azure202x-az05
+추가적인 내용은 다음을 확인하세요.  
+Azure 가상머신 https://aka.ms/edx-azure202x-az01  
+앱 서비스 https://aka.ms/edx-azure202x-az03  
+클라우드 서비스 가격 https://aka.ms/edx-azure202x-az04   
+가상네트워크 https://aka.ms/edx-azure202x-az05  
 
 #### 비디오: Azure 가상머신과 온프레미스 비교
 
