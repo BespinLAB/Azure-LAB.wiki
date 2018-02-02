@@ -1,5 +1,5 @@
   * [Home](./Home)
-    * [Test]
+  * [Azure VM](./Azure-VM)
   * [Cloud Administration](./Cloud-Administration)
 
 
