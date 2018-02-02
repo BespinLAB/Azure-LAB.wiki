@@ -8,21 +8,21 @@
 
 ## 가상머신 소개
 
-#### 비디오: 가상머신 소개
+### 비디오: 가상머신 소개
 
-[![가상머신 소개](http://img.youtube.com/vi/KSVr31kBZxs/0.jpg){: target="_blank" }](https://youtu.be/KSVr31kBZxs?t=0s)
+[![가상머신 소개](http://img.youtube.com/vi/KSVr31kBZxs/0.jpg)](https://youtu.be/KSVr31kBZxs?t=0s)
 
-#### 데모: 가상머신 만들기
+### 데모: 가상머신 만들기
 
-[![가상머신 소개](http://img.youtube.com/vi/r-F-lAcioiI/0.jpg){: target="_blank" }](https://youtu.be/r-F-lAcioiI?t=0s)
+[![가상머신 소개](http://img.youtube.com/vi/r-F-lAcioiI/0.jpg)](https://youtu.be/r-F-lAcioiI?t=0s)
 
-#### IaaS 클라우드 서비스란?
+### IaaS 클라우드 서비스란?
 
 IaaS(Infrastructure as a Service)는 인터넷을 통해 프로비전 및 관리되는 인스턴트 컴퓨팅 인프라입니다. 필요에 맞춰 규모를 확장 · 축소하고 사용량에 따라 비용을 지불하십시오.
 
 ![](https://prod-edxapp.edx-cdn.org/assets/courseware/v1/bde7cfedb219be0e6ec908213a936e39/asset-v1:Microsoft+AZURE202x+1T2018+type@asset+block/M1L1T1-kCsV9VI.png)
 
-##### IaaS 비즈니스 사례
+#### IaaS 비즈니스 사례
 
 - **테스트와 개발**
   개발환경을 빠르게 구성 및 제거할 수 있고, 새로운 애플리케이션을 보다 신속하게 출시할 수 있습니다. IaaS를 사용하면 dev-test 환경의 확장 · 축소가 빠르고 경제적입니다.
@@ -35,7 +35,7 @@ IaaS(Infrastructure as a Service)는 인터넷을 통해 프로비전 및 관리
 - **빅데이터 분석**
   빅데이터는 잠재적 가치가 있는 패턴, 경향, 그리고 연관성 등을 포함한 막대한 양의 데이터를 의미합니다. 숨겨진 패턴을 찾거나 추출하는 데이터 마이닝에 필요한 막대한 처리 성능을 IaaS를 통해 경제적으로 활용할 수 있습니다.
 
-#### 가상머신이란?
+### 가상머신이란?
 
 Azure 가상머신은 Azure가 제공하는 확장가능한 온디맨드 서비스 중 하나입니다. 일반적으로 컴퓨팅 환경을 제어할 필요가 앱 혹은 클라우드 서비스에서 제공하는 범위보다 클 경우, 가상머신을 선택하게 됩니다. Azure 가상머신은 운영체제, 저장소, 네트워킹 기능을 제공하며, 다양한 응용프로그램을 실행할 수 있습니다.
 
@@ -45,7 +45,7 @@ Azure 가상머신은 가상머신을 구동할 물리적 하드웨어를 구입
 
 Azure 가상머신으로 클라우드 상에서 가상머신을 만들고 사용할 수 있습니다. IaaS에서 다양한 방법으로 가상머신을 활용할 수 있습니다.
 
-##### 가상머신 활용사례
+#### 가상머신 활용사례
 
 - **테스트와 개발**
   가상머신으로 다른 운영체제와 응용프로그램 설정을 쉽게 구성할 수 있습니다. 테스트와 개발 과정에서 더 이상 필요하지 않은 가상머신을 쉽게 제거할 수도 있습니다.
@@ -64,7 +64,7 @@ Azure 가상머신 https://aka.ms/edx-azure202x-az01
 클라우드 서비스 가격 https://aka.ms/edx-azure202x-az04   
 가상네트워크 https://aka.ms/edx-azure202x-az05  
 
-#### 비디오: Azure 가상머신과 온프레미스 비교
+### 비디오: Azure 가상머신과 온프레미스 비교
 
 [![Video Label](http://img.youtube.com/vi/TTGyL11S5o8/0.jpg)](https://youtu.be/TTGyL11S5o8?t=0s) 
 
